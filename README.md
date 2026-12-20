@@ -1,5 +1,7 @@
 # Habit Tracker Downloads
 
+<img src="assets/icon.png" width="84" align="right" alt="Habit Tracker logo" />
+
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-v2.0.0-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/chiefkabui-ctrl/habit-tracker-downloads/releases/download/v2.0.0/Habit.Tracker.Setup.2.0.0.exe)
 [![Download Portable](https://img.shields.io/badge/Download%20Portable-v2.0.0-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/chiefkabui-ctrl/habit-tracker-downloads/releases/download/v2.0.0/Habit.Tracker.2.0.0.exe)
 
